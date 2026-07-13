@@ -1,0 +1,31 @@
+{
+  "name": "amirrezashf/woocommerce-customer-journey-tracker",
+  "description": "Tracks customer browsing paths before checkout and displays them on WooCommerce order screens.",
+  "homepage": "https://github.com/amirrezashf/WooCommerce-Customer-Journey-Tracker",
+  "type": "wordpress-plugin",
+  "license": "GPL-3.0",
+  "require": {
+    "php": ">=7.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "CustomerJourneyForWooCommerce\\": "src/"
+    }
+  },
+  "scripts": {
+    "phpcs": [
+      "phpcs -s -p"
+    ],
+    "phpcs-pre-commit": [
+      "phpcs -s -p -n"
+    ],
+    "phpcbf": [
+      "phpcbf -p"
+    ]
+  },
+  "config": {
+    "allow-plugins": {
+      "composer/installers": true
+    }
+  }
+}

@@ -1,0 +1,225 @@
+#customer-journey {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: none;
+  background: #fff;
+}
+
+#customer-journey .postbox-header {
+  background: #fff;
+  border-bottom: 1px solid #eef2f7;
+  padding: 10px 12px;
+}
+
+#customer-journey .postbox-header h2 {
+  font-size: 13px;
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.4;
+}
+
+#customer-journey .inside {
+  padding: 0;
+  margin: 0;
+  background: #fff;
+}
+
+#customer-journey .cjforwoo-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  direction: rtl;
+}
+
+#customer-journey .cjforwoo-table tr:last-child td {
+  border-bottom: 0;
+}
+
+#customer-journey .cjforwoo-table td {
+  vertical-align: top;
+  border-bottom: 1px solid #f1f5f9;
+  padding: 10px 12px;
+  background: #fff;
+}
+
+#customer-journey .cjforwoo-table td.date {
+  background: #fafafa;
+  color: #4b5563;
+  font-weight: 700;
+  border-bottom-color: #eceff3;
+  font-size: 11px;
+}
+
+#customer-journey .cjforwoo-table td.time {
+  width: 92px;
+  color: #6b7280;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+#customer-journey .cjforwoo-table td.duration {
+  width: 92px;
+  color: #6b7280;
+  white-space: nowrap;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+  font-size: 12px;
+}
+
+#customer-journey .title-area {
+  position: relative;
+}
+
+#customer-journey .title-area .cjforwoo-line {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+#customer-journey .title-area .title {
+  font-weight: 700;
+  color: #111827;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+#customer-journey .title-area .path {
+  color: #6b7280;
+  word-break: break-word;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+}
+
+#customer-journey .title-area .path em {
+  color: #64748b;
+  font-style: normal;
+  background: #f8fafc;
+  border: 1px solid #e5e7eb;
+  border-radius: 999px;
+  padding: 1px 6px;
+  font-size: 11px;
+}
+
+#customer-journey .title-area .go {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: auto;
+  color: #2563eb;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 0;
+  min-height: 0;
+  transition: color .18s ease;
+  font-size: 12px;
+}
+
+#customer-journey .title-area .go:hover {
+  color: #1d4ed8;
+  background: transparent;
+  border-color: transparent;
+}
+
+#customer-journey .cjforwoo-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  background: #f3f4f6;
+  color: #9ca3af;
+  line-height: 1;
+  font-size: 9px;
+  flex: 0 0 16px;
+  border: 1px solid #e5e7eb;
+}
+
+#customer-journey .cjforwoo-icon-check {
+  background: #ecfdf5;
+  color: #059669;
+  border-color: #bbf7d0;
+}
+
+#customer-journey .ordered td {
+  background: #fcfcfc;
+}
+
+#customer-journey .ordered .title {
+  color: #166534;
+}
+
+#customer-journey .cjforwoo-sep {
+  color: #d1d5db;
+}
+
+#customer-journey .parameters {
+  margin: 8px 0 0 22px;
+  padding: 8px 10px;
+  list-style: none;
+  background: #fafafa;
+  border: 1px solid #edf2f7;
+  border-radius: 8px;
+  color: #475569;
+  font-size: 11px;
+}
+
+#customer-journey .parameters li {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+  line-height: 1.8;
+}
+
+#customer-journey .parameters li + li {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px dashed #e5e7eb;
+}
+
+#customer-journey .parameters strong {
+  color: #0f172a;
+}
+
+#customer-journey .cjforwoo-arrow {
+  color: #94a3b8;
+  margin: 0 1px;
+}
+
+@media (max-width: 782px) {
+  #customer-journey {
+    border-radius: 8px;
+  }
+
+  #customer-journey .postbox-header {
+    padding: 9px 10px;
+  }
+
+  #customer-journey .cjforwoo-table td {
+    padding: 9px 10px;
+  }
+
+  #customer-journey .cjforwoo-table td.time,
+  #customer-journey .cjforwoo-table td.duration {
+    width: 76px;
+  }
+
+  #customer-journey .title-area .go {
+    margin-right: 0;
+  }
+
+  #customer-journey .parameters {
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
